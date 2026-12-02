@@ -134,7 +134,23 @@ const SMALLER_IMAGE_PATHS = new Set([
   "obrazki/Night/939a4ca15898dcd39af41d48d001f8a3.gif",
   "obrazki/Night/Zrzut ekranu 2026-11-25 o 15.53.29.png",
   "obrazki/Night/b330a33e3dfca9f1e07152212c050de6.jpg",
-  "obrazki/Night/f102ecef987c7c334b291dd9c908aec3.jpg"
+  "obrazki/Night/f102ecef987c7c334b291dd9c908aec3.jpg",
+  "obrazki/Morning/92cec75cb00a4267796ac3e471df5ba8.jpg",
+  "obrazki/Midday/0ceac5926067be2b4a11389d5ebec395 (1).jpg",
+  "obrazki/Midday/0ceac5926067be2b4a11389d5ebec395.jpg",
+  "obrazki/Midday/6a4c3af75538bb677324cd3471e43faf.jpg",
+  "obrazki/Midday/e24f4acf35d33df08d27337aab637b55.jpg",
+  "obrazki/Evening/28192063a46127f032380ef0efc6cfd7.jpg",
+  "obrazki/Evening/2895666ff519f6f9a203f6e49070b99c.jpg",
+  "obrazki/Evening/431d059c3c6243253e8e3410abf4505b.jpg",
+  "obrazki/Evening/560ecceb3425deb4268ced75975928db.jpg",
+  "obrazki/Evening/dfd2679a5bf7d4eed389ff3e7bd32651.jpg",
+  "obrazki/Evening/e6693c05e1ebe5d9eb8e23e5b366060b.jpg",
+  "obrazki/Night/1340490205f6544e8353a66a68d11d8e.jpg",
+  "obrazki/Night/5f9c95b4f2be4ee72fc4b720435c3662.jpg",
+  "obrazki/Night/96b5af74077577a36fd48ebc82e54783.jpg",
+  "obrazki/Night/a40627a3e06c8367dfe990e30126f047.jpg",
+  "obrazki/Night/e069535590e016e36aef1d94c95ab514.jpg"
 ]);
 
 function getPeriod(hour) {
