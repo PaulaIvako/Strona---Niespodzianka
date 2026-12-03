@@ -150,7 +150,13 @@ const SMALLER_IMAGE_PATHS = new Set([
   "obrazki/Night/5f9c95b4f2be4ee72fc4b720435c3662.jpg",
   "obrazki/Night/96b5af74077577a36fd48ebc82e54783.jpg",
   "obrazki/Night/a40627a3e06c8367dfe990e30126f047.jpg",
-  "obrazki/Night/e069535590e016e36aef1d94c95ab514.jpg"
+  "obrazki/Night/e069535590e016e36aef1d94c95ab514.jpg",
+  "obrazki/Morning/93d84bee2886356f931dfa82971053db.jpg",
+  "obrazki/Evening/54ea758923a482bfe08c14c602747672.jpg",
+  "obrazki/Evening/6cb2d033b8c93b87da5e2d4536013336.jpg",
+  "obrazki/Evening/7bcc22370349b77452410cc9d56f1a6b.jpg",
+  "obrazki/Evening/bf67f141b0f6f7a8095765ab9759adfd.jpg",
+  "obrazki/Evening/cfb09b5ceb160a7ed048f4bb70f8af4d.jpg"
 ]);
 
 function getPeriod(hour) {
@@ -257,6 +263,14 @@ function saveUsedImages(period, used) {
   }
 }
 
+// Odśwież zmienione pliki także w przeglądarkach, które pamiętają starsze wersje.
+const UPDATED_IMAGE_PATHS = new Set([
+  "obrazki/Night/0ba8f2de979df505b58ac8121b84f2c0.jpg",
+  "obrazki/Night/121c1d073ad6c217e93df0c601ce9c77.jpg",
+  "obrazki/Night/28b5001cec9d41a75dddeb62ea08f690.jpg",
+  "obrazki/Night/d1656632c7ecb99dd148868778172117.jpg"
+]);
+
 function preloadImage(url) {
   return new Promise((resolve, reject) => {
     const img = new Image();
@@ -282,10 +296,11 @@ async function renderNewImage(period) {
     const index = Math.floor(Math.random() * remaining.length);
     const [url] = remaining.splice(index, 1);
     try {
-      await preloadImage(url);
+      const imageUrl = UPDATED_IMAGE_PATHS.has(url) ? `${url}?v=20261203` : url;
+      await preloadImage(imageUrl);
       if (request !== imageRequest) return;
       imageEl.classList.toggle("smaller-image", SMALLER_IMAGE_PATHS.has(url));
-      imageEl.src = url;
+      imageEl.src = imageUrl;
       imageEl.alt = "Laurka dnia";
       lastImageUrl = url;
       used.add(url);
