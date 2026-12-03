@@ -107,16 +107,16 @@ const SMALLER_IMAGE_PATHS = new Set([
   "obrazki/Morning/c07bac81db6a3ef155f1e4bab55c0208.jpg",
   "obrazki/Morning/d7d5c2db6050f628ae98d613d9bf3c80.jpg",
   "obrazki/Midday/0490513c0050659d1712fb0a416be983.jpg",
-  "obrazki/Midday/0c0c200ee666f333c9b73a9dd197160d.jpg",
+  "obrazki/Evening/0c0c200ee666f333c9b73a9dd197160d.jpg",
   "obrazki/Midday/1316c631f23bc01d9b3b37e917edd9a8.jpg",
   "obrazki/Midday/1b1f341d185055c55e41718bfca18dc3.jpg",
-  "obrazki/Midday/39ca8976824a7201e71f030fd024d847.jpg",
+  "obrazki/Evening/39ca8976824a7201e71f030fd024d847.jpg",
   "obrazki/Midday/48fdb46bf6af63024f4583c4f07374a5.jpg",
   "obrazki/Midday/505bffa305eb944e9ccf573ff9d231a9.jpg",
   "obrazki/Midday/584156b385c480156e7f95772150af54.jpg",
   "obrazki/Midday/95e878c4eb5b62c64c9b.jpg",
   "obrazki/Midday/ad9c48a4d67c6061438b3d3619704417.jpg",
-  "obrazki/Midday/beb81f96a49a13f940a1288d38253d98.jpg",
+  "obrazki/Evening/beb81f96a49a13f940a1288d38253d98.jpg",
   "obrazki/Midday/c8e7451bb9fb8d733fbf893b3fe6f242.jpg",
   "obrazki/After Work/26c03e1e66b0f5cc39e023e711d95c02.jpg",
   "obrazki/After Work/9d6fbcd8bd269b0d7066441e9c437e40.jpg",
@@ -136,7 +136,6 @@ const SMALLER_IMAGE_PATHS = new Set([
   "obrazki/Night/b330a33e3dfca9f1e07152212c050de6.jpg",
   "obrazki/Night/f102ecef987c7c334b291dd9c908aec3.jpg",
   "obrazki/Morning/92cec75cb00a4267796ac3e471df5ba8.jpg",
-  "obrazki/Midday/0ceac5926067be2b4a11389d5ebec395 (1).jpg",
   "obrazki/Midday/0ceac5926067be2b4a11389d5ebec395.jpg",
   "obrazki/Midday/6a4c3af75538bb677324cd3471e43faf.jpg",
   "obrazki/Midday/e24f4acf35d33df08d27337aab637b55.jpg",
@@ -268,7 +267,9 @@ const UPDATED_IMAGE_PATHS = new Set([
   "obrazki/Night/0ba8f2de979df505b58ac8121b84f2c0.jpg",
   "obrazki/Night/121c1d073ad6c217e93df0c601ce9c77.jpg",
   "obrazki/Night/28b5001cec9d41a75dddeb62ea08f690.jpg",
-  "obrazki/Night/d1656632c7ecb99dd148868778172117.jpg"
+  "obrazki/Night/d1656632c7ecb99dd148868778172117.jpg",
+  "obrazki/Midday/584156b385c480156e7f95772150af54.jpg",
+  "obrazki/Midday/7be67d1818ede08376b6cb9c09c0ec13.jpg"
 ]);
 
 function preloadImage(url) {
@@ -296,7 +297,7 @@ async function renderNewImage(period) {
     const index = Math.floor(Math.random() * remaining.length);
     const [url] = remaining.splice(index, 1);
     try {
-      const imageUrl = UPDATED_IMAGE_PATHS.has(url) ? `${url}?v=20261203` : url;
+      const imageUrl = UPDATED_IMAGE_PATHS.has(url) ? `${url}?v=20261203b` : url;
       await preloadImage(imageUrl);
       if (request !== imageRequest) return;
       imageEl.classList.toggle("smaller-image", SMALLER_IMAGE_PATHS.has(url));
