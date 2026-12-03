@@ -155,7 +155,8 @@ const SMALLER_IMAGE_PATHS = new Set([
   "obrazki/Evening/6cb2d033b8c93b87da5e2d4536013336.jpg",
   "obrazki/Evening/7bcc22370349b77452410cc9d56f1a6b.jpg",
   "obrazki/Evening/bf67f141b0f6f7a8095765ab9759adfd.jpg",
-  "obrazki/Evening/cfb09b5ceb160a7ed048f4bb70f8af4d.jpg"
+  "obrazki/Evening/cfb09b5ceb160a7ed048f4bb70f8af4d.jpg",
+  "obrazki/After Work/423843b9460ae5c214c52f4f62962b9c.jpg"
 ]);
 
 function getPeriod(hour) {
